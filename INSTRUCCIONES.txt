@@ -1,0 +1,44 @@
+INSTRUCCIONES PARA INSTALAR Y USAR EL CRUD DE LARAVEL
+======================================================
+
+1. REQUISITOS PREVIOS:
+   - PHP 8.1 o superior
+   - Composer
+   - MySQL o PostgreSQL
+
+2. INSTALACIÓN:
+
+   a) Crear un nuevo proyecto Laravel:
+      composer create-project laravel/laravel nombre-proyecto
+
+   b) Copiar todos los archivos proporcionados a sus respectivas carpetas
+
+   c) Configurar la base de datos en el archivo .env:
+      DB_CONNECTION=mysql
+      DB_HOST=127.0.0.1
+      DB_PORT=3306
+      DB_DATABASE=nombre_base_datos
+      DB_USERNAME=tu_usuario
+      DB_PASSWORD=tu_contraseña
+
+3. EJECUTAR MIGRACIONES:
+   php artisan migrate
+
+4. INICIAR EL SERVIDOR:
+   php artisan serve
+
+5. ACCEDER A LA APLICACIÓN:
+   Abrir el navegador en: http://localhost:8000
+
+6. FUNCIONALIDADES:
+   - Gestión completa de Categorías (Crear, Leer, Actualizar, Eliminar)
+   - Gestión completa de Artículos (Crear, Leer, Actualizar, Eliminar)
+   - Relación entre Artículos y Categorías
+   - Interfaz simple y funcional
+
+7. ESTRUCTURA DE ARCHIVOS:
+   - Migraciones: database/migrations/
+   - Modelos: app/Models/
+   - Controladores: app/Http/Controllers/
+   - Vistas: resources/views/
+   - Rutas: routes/web.php
